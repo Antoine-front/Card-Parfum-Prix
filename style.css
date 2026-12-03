@@ -1,0 +1,85 @@
+*::after,
+*::before,
+*{
+    margin : 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --couleur-primaire-1 : hsl(158, 36%, 37%);
+    --couleur-primaire-2 : hsl(158, 42%, 18%);
+
+    --couleur-neutre-1 : hsl(212, 21%, 14%);
+    --couleur-neutre-2 : hsl(228, 12%, 48%);
+    --couleur-neutre-3 : hsl(30, 38%, 92%);
+    --couleur-neutre-4 : hsl(0, 0%, 100%);
+}
+
+body{
+    font-family: "Montserrat";
+    background-color: var(--couleur-neutre-3);
+    padding: 2rem;;
+}
+
+.carte{
+    background-color: var(--couleur-neutre-4);
+    place-items: center;
+}
+
+main{
+    padding: 1.5rem;
+}
+
+.parfum{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+h1{
+    margin: 1rem 0 1rem 0;
+    font-family: "Fraunces";
+}
+
+.Prix{
+    display: flex;
+    align-items: center;
+    margin: 1rem 0 1rem 1rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.prix-aggrandi{
+    padding-right: 0.5rem;
+    font-size: 2rem;
+    color: var(--couleur-primaire-1);
+    font-weight: 700;
+}
+
+.prix-barre{
+    color: var(--couleur-neutre-2);
+    text-decoration: line-through;
+}
+
+button{
+    border: none;
+    padding: 0.3rem 0 0.5rem;
+    border-radius: 5px;
+    color: var(--couleur-neutre-4);
+    background-color: var(--couleur-primaire-2);
+    width: 100%;
+}
+
+p{
+    color: var(--couleur-neutre-2);
+    font-size: 14px;
+    text-align: left;
+}
+
+@media(min-width : 40rem){
+    .carte{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    
+    }
+}
